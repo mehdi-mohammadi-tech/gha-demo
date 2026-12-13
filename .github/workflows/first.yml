@@ -4,8 +4,17 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: my first step
-        run: |
-          echo "the 1 line"
-          echo "the 2 line"
-          echo "the 3 line"
+      - name: build step
+        run: echo "A demo build"
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test step
+        run: echo "Running test case"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy step
+        run: echo "Deploying the App"
+
