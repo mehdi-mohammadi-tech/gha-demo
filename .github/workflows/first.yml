@@ -1,0 +1,8 @@
+name: the first workflow
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: my first step
+        run: echo "this step run on the build"
