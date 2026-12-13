@@ -5,4 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: my first step
-        run: echo "this step run on the build"
+        run: |
+          echo "the 1 line"
+          echo "the 2 line"
+          echo "the 3 line"
